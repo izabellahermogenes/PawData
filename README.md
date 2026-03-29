@@ -11,9 +11,7 @@ Built as a collaborative project, PawData combines modern mobile development wit
 ### 📱 Mobile
 - Swift (iOS)
 - Kotlin (Android)
-
-### ⚙️ Backend
-- .NET REST API
+- .Net (Web)
 
 ### ☁️ Cloud & Infrastructure (AWS)
 - AWS Lambda (serverless functions)
