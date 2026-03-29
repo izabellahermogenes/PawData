@@ -9,7 +9,7 @@ Built as a collaborative project, PawData combines modern mobile development wit
 ## 🚀 Tech Stack
 
 ### 📱 Mobile
-- Flutter (iOS – Me)
+- Swift (iOS)
 - Kotlin (Android)
 
 ### ⚙️ Backend
@@ -52,7 +52,7 @@ Built as a collaborative project, PawData combines modern mobile development wit
 PawData is built using a **serverless and scalable AWS architecture**:
 
 ### 📲 Client Applications
-- Flutter (iOS)
+- Swift (iOS)
 - Kotlin (Android)
 - Web (.NET)
 
@@ -75,7 +75,7 @@ PawData is built using a **serverless and scalable AWS architecture**:
 
 ## 🛠️ How We Built It
 
-- Designed modular mobile apps using Flutter & Kotlin  
+- Designed modular mobile apps using Swift & Kotlin  
 - Built RESTful APIs using .NET  
 - Implemented serverless backend with AWS Lambda  
 - Structured and managed data using PostgreSQL  
@@ -96,7 +96,7 @@ We wanted to build something **practical and scalable** — not just a UI clone.
 
 ## 📚 What I Learned
 
-- Cross-platform development using Flutter  
+- Cross-platform development using Swift  
 - Designing scalable systems with AWS  
 - Serverless architecture (Lambda + API Gateway)  
 - Media storage integration (S3)  
